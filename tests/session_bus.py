@@ -46,6 +46,12 @@ try:
         client.terminate()
         output = client.communicate(timeout=2)[0]
         signals = [s for s in output.splitlines() if "PropertiesChanged" in s]
+        # The fixture announces its poll before D-Bus delivers the initial state.
+        # A fast subscriber can see that publication as well as the five transitions.
+        if len(signals) == 6:
+            initial_signal = signals.pop(0)
+            assert all(field in initial_signal for field in (
+                "'Availability': <'current'>", "'Charge': <'charging'>", "'Percent': <0>")), output
         assert len(signals) == 5, output
         assert "stale" in signals[0] and "LastPercent" in signals[0] and "timeout" in signals[0]
         assert "unavailable" in signals[1] and "Percent" not in signals[1]
