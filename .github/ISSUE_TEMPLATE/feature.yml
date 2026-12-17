@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose an improvement.
+body:
+- type: markdown
+  attributes:
+    value: Use English or português brasileiro. Never share credentials, serial numbers,
+      MAC addresses, raw HID data or sensitive screenshots. / Não envie credenciais,
+      seriais, endereços MAC, dados HID brutos ou capturas com informações sensíveis.
+- type: input
+  id: field0
+  attributes:
+    label: Problem or use case
+  validations:
+    required: true
+- type: textarea
+  id: field1
+  attributes:
+    label: Proposed behavior
+  validations:
+    required: true
+- type: textarea
+  id: field2
+  attributes:
+    label: Alternatives considered
+  validations:
+    required: false

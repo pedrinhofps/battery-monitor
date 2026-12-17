@@ -1,0 +1,38 @@
+name: Device compatibility request
+description: Request a specific device or transport.
+body:
+- type: markdown
+  attributes:
+    value: Use English or português brasileiro. Never share credentials, serial numbers,
+      MAC addresses, raw HID data or sensitive screenshots. / Não envie credenciais,
+      seriais, endereços MAC, dados HID brutos ou capturas com informações sensíveis.
+- type: input
+  id: field0
+  attributes:
+    label: Brand and exact model
+  validations:
+    required: true
+- type: input
+  id: field1
+  attributes:
+    label: Transport (USB cable, receiver or Bluetooth)
+  validations:
+    required: true
+- type: input
+  id: field2
+  attributes:
+    label: Linux distribution and kernel version
+  validations:
+    required: true
+- type: textarea
+  id: field3
+  attributes:
+    label: USB VID:PID and revision if applicable (otherwise N/A)
+  validations:
+    required: true
+- type: textarea
+  id: field4
+  attributes:
+    label: Battery information already available in Linux
+  validations:
+    required: true
