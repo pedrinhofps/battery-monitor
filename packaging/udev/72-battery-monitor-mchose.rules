@@ -1,0 +1,2 @@
+ACTION!="remove", SUBSYSTEM=="hidraw", SUBSYSTEMS=="usb", ATTRS{idVendor}=="3837", ATTRS{idProduct}=="6011", ENV{.BATTERY_MONITOR_MCHOSE_RECEIVER}="1"
+ACTION!="remove", SUBSYSTEM=="hidraw", ENV{.BATTERY_MONITOR_MCHOSE_RECEIVER}=="1", SUBSYSTEMS=="usb", ATTRS{bInterfaceNumber}=="03", TAG+="uaccess"

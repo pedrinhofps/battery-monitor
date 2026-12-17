@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Battery Monitor
+Comment=Monitor peripheral batteries
+Comment[pt_BR]=Monitore as baterias dos periféricos
+Exec=battery-monitor
+Icon=battery-monitor
+Categories=System;Monitor;
+Terminal=false

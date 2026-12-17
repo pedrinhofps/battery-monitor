@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="#ffffff">
+  <title>Headphones</title>
+  <path fill-rule="evenodd" d="M5 34 V30 C5 15 17 4 32 4 S59 15 59 30 V34 H51 V30 C51 19 43 12 32 12 S13 19 13 30 V34 Z"/><path fill-rule="evenodd" d="M12 28 H15 Q22 28 22 35 V51 Q22 58 15 58 H12 Q5 58 5 51 V35 Q5 28 12 28 ZM9.5 35 H9.5 Q11 35 11 36.5 V49.5 Q11 51 9.5 51 H9.5 Q8 51 8 49.5 V36.5 Q8 35 9.5 35 Z"/><path fill-rule="evenodd" d="M49 28 H52 Q59 28 59 35 V51 Q59 58 52 58 H49 Q42 58 42 51 V35 Q42 28 49 28 ZM54.5 35 H54.5 Q56 35 56 36.5 V49.5 Q56 51 54.5 51 H54.5 Q53 51 53 49.5 V36.5 Q53 35 54.5 35 Z"/>
+</svg>

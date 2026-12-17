@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="#ffffff">
+  <title>Mouse</title>
+  <path fill-rule="evenodd" d="M30.7 4.05 C21.3 4.7 14 12.2 14 22 V23.7 H30.7 V21.8 Q28 21.1 28 18 V12 Q28 8.9 30.7 8.2 Z"/><g transform="translate(64 0) scale(-1 1)"><path fill-rule="evenodd" d="M30.7 4.05 C21.3 4.7 14 12.2 14 22 V23.7 H30.7 V21.8 Q28 21.1 28 18 V12 Q28 8.9 30.7 8.2 Z"/></g><path fill-rule="evenodd" d="M14 26.3 H50 V42 A18 18 0 0 1 14 42 Z"/>
+</svg>

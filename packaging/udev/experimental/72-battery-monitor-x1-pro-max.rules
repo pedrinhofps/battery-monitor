@@ -1,0 +1,2 @@
+ACTION!="remove", SUBSYSTEM=="hidraw", SUBSYSTEMS=="usb", ATTRS{idVendor}=="373b", ATTRS{idProduct}=="1017", ATTRS{bcdDevice}=="0218", ENV{.BATTERY_MONITOR_X1_PRO_MAX}="1"
+ACTION!="remove", SUBSYSTEM=="hidraw", ENV{.BATTERY_MONITOR_X1_PRO_MAX}=="1", SUBSYSTEMS=="usb", ATTRS{bInterfaceNumber}=="01", TAG+="uaccess"

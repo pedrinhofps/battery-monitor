@@ -1,0 +1,29 @@
+# Local builds, CMake and Ninja
+/build/
+/build-*/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+CTestTestfile.cmake
+Testing/
+cmake_install.cmake
+compile_commands.json
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+/_deps/
+/.qt/
+
+# Generated artifacts and local editor files
+*.o
+*.qm
+*.pkg.tar.*
+*.user
+*.user.*
+/.cache/
+/.idea/
+/.vscode/
+*~
+/dist/

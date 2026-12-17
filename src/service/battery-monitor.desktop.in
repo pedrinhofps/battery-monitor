@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Battery Monitor
+Exec=@EXEC@
+Terminal=false
+Hidden=@HIDDEN@
+TryExec=@TRY_EXEC@

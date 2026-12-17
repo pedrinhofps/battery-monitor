@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.batterymonitor.panel",
+        "Name": "Battery Monitor",
+        "Description": "Peripheral batteries in the panel or a popup",
+        "Description[pt_BR]": "Baterias dos periféricos no painel ou em uma lista expansível",
+        "Icon": "battery-good",
+        "Category": "System Information",
+        "Version": "@BATTERY_VERSION@",
+        "Authors": [{"Name": "Battery Monitor"}]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Solid Collection",
+  "collection_id": "solid",
+  "version": "1.0.0",
+  "viewBox": [
+    0,
+    0,
+    64,
+    64
+  ],
+  "source_color": "#ffffff",
+  "background": "transparent",
+  "tint_method": "Use the SVG alpha as a mask for the chosen color; QPainter CompositionMode_SourceIn.",
+  "icons": [
+    {
+      "id": "mouse",
+      "name_pt_BR": "Mouse",
+      "name_en": "Mouse",
+      "file": "icons/mouse.svg"
+    },
+    {
+      "id": "headset",
+      "name_pt_BR": "Headset",
+      "name_en": "Headphones",
+      "file": "icons/headset.svg"
+    },
+    {
+      "id": "keyboard",
+      "name_pt_BR": "Teclado",
+      "name_en": "Keyboard",
+      "file": "icons/keyboard.svg"
+    },
+    {
+      "id": "earbuds",
+      "name_pt_BR": "Earbuds",
+      "name_en": "Earbuds",
+      "file": "icons/earbuds.svg"
+    },
+    {
+      "id": "controller",
+      "name_pt_BR": "Controle",
+      "name_en": "Controller",
+      "file": "icons/controller.svg"
+    },
+    {
+      "id": "microphone",
+      "name_pt_BR": "Microfone",
+      "name_en": "Microphone",
+      "file": "icons/microphone.svg"
+    },
+    {
+      "id": "speaker",
+      "name_pt_BR": "Caixa de som",
+      "name_en": "Speaker",
+      "file": "icons/speaker.svg"
+    },
+    {
+      "id": "battery",
+      "name_pt_BR": "Bateria",
+      "name_en": "Battery",
+      "file": "icons/battery.svg"
+    }
+  ]
+}
