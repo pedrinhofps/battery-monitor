@@ -1,0 +1,32 @@
+{
+  "UUID": "io.github.pedrinhofps.batterymonitor",
+  "Name": "Battery Monitor",
+  "Category": "Battery Monitor",
+  "Author": "Battery Monitor",
+  "Description": "Níveis de bateria do serviço local",
+  "Version": "1.0.0",
+  "SDKVersion": 2,
+  "CodePathLin": "battery-keys",
+  "Icon": "assets/device.svg",
+  "PropertyInspectorPath": "inspector/index.html",
+  "Actions": [
+    {
+      "UUID": "io.github.pedrinhofps.batterymonitor.device",
+      "Name": "Device Battery",
+      "Tooltip": "Um dispositivo · tecla quadrada",
+      "Controllers": ["Keypad"],
+      "Devices": ["D200", "D200X"],
+      "Icon": "assets/device.svg",
+      "States": [{"Image": "assets/device.svg", "ShowTitle": false}]
+    },
+    {
+      "UUID": "io.github.pedrinhofps.batterymonitor.dashboard",
+      "Name": "Battery Dashboard",
+      "Tooltip": "Até três dispositivos · Wide Key",
+      "Controllers": ["Keypad"],
+      "Devices": ["D200", "D200X"],
+      "Icon": "assets/dashboard.svg",
+      "States": [{"Image": "assets/dashboard.svg", "ShowTitle": false}]
+    }
+  ]
+}

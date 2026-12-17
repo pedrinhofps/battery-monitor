@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.45 system-ui, sans-serif;
+  color: #ebeeed;
+  background: #232526;
+  accent-color: #78dbb7;
+  --mint: #91dfc4;
+  --line: #454e4c;
+}
+* { box-sizing: border-box }
+body { margin: 0 }
+main { max-width: 510px; margin: auto; padding: 12px 14px }
+header, .row, .pair { display: flex; gap: 6px; align-items: center }
+header { justify-content: space-between; flex-wrap: wrap }
+small { font-size: 12px; color: #b6bdbb }
+.preview {
+  margin: 12px 0;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  background: #191c1d;
+}
+img { display: block; margin: auto; max-width: 100%; max-height: 155px; border-radius: 7px }
+details { border-bottom: 1px solid var(--line); margin-bottom: 9px; padding-bottom: 6px }
+summary { padding: 7px 0; font-weight: 650; color: var(--mint); cursor: pointer }
+summary::marker { color: #77b4a0 }
+.field { display: grid; grid-template-columns: 42% minmax(0,1fr); gap: 6px; align-items: center; margin: 7px 0 }
+input, button, select {
+  min-width: 0;
+  color: inherit;
+  background: #2c3030;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 7px;
+  font: inherit;
+}
+button { cursor: pointer }
+button:hover, :focus-visible { border-color: var(--mint) }
+.row select, .pair input[type=text] { width: 100% }
+.row button { flex: none }
+input[type=checkbox] { justify-self: start; width: 17px; height: 17px; margin: 0 }
+input[type=color] { width: 36px; height: 32px; flex: none; padding: 2px }
+input:invalid { border-color: #eea798 }
+#add { width: 100%; color: var(--mint); background: #334842; margin: 0 0 6px }
+[hidden], :empty:is(nav,output,small) { display:none }
+.top { position:sticky; top:0; background:#232526; z-index:2; padding:6px 0 }
+.preview { padding:0; background:repeating-conic-gradient(#363c3d 0 25%,#2a2f30 0 50%) 0 / 16px 16px; width:fit-content; max-width:100%; margin:9px auto }
+img { max-height:130px }
+nav, .toolbar { display:flex; gap:4px; background:#191c1d; border:1px solid var(--line); border-radius:8px; padding:3px }
+nav button, .toolbar button { flex:1; background:transparent; border-color:transparent; font-size:12px; padding:5px; text-overflow:ellipsis; white-space:nowrap; overflow:hidden }
+[aria-pressed=true] { background:#334842; color:#c0efdb }
+summary small { float:right; font-weight:400 }
+summary { padding:9px 0 }
+details { margin-bottom:2px; padding:0 0 4px }
+details > button, details > small { margin:5px 0; display:block }
+.field { grid-template-columns: minmax(0,39%) minmax(0,1fr); gap:8px }
+.field label { overflow-wrap:anywhere; font-size:13px }
+.field input[type=checkbox] { justify-self:end }
+.numbers { display:grid; grid-template-columns:minmax(30px,1fr) 60px; align-items:center; gap:5px }
+input[type=range] { width:100%; margin:0; padding:0; cursor:pointer }
+input[type=number] { padding:4px; font-size:13px }
+input[type=file] { font-size:11px;padding:4px }
+.row { margin:5px 0 }
+.chip { height:31px; width:36px; flex:none }
+.picker, .families { border:1px solid var(--line); border-radius:8px; background:#1a1e1e; padding:10px; margin:8px 0 }
+.swatches { display:grid; gap:5px; grid-template-columns:repeat(8,1fr); margin:6px 0 }
+.swatches small { grid-column:1/-1 }
+.swatches button { height:24px; border-color:#ffffff35; padding:0 }
+.sv { position:relative; height:105px; margin:8px 3px; touch-action:none; cursor:crosshair; background-image:linear-gradient(transparent,#000),linear-gradient(90deg,#fff,transparent) }
+.sv span { position:absolute; width:13px; height:13px; border:2px solid white; box-shadow:0 0 0 1px #222; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none }
+input.hue { appearance:none; -webkit-appearance:none; height:14px; background:linear-gradient(90deg,red,#ff0,lime,cyan,blue,#f0f,red); border:0 }
+.picker output { min-width:40px; text-align:right; font-size:12px }
+.picker button:hover { outline:1px solid var(--mint) }
+.families { max-height:168px; overflow:auto; padding:3px }
+.families button { display:block; width:100%; text-align:left; background:transparent; border-color:transparent }
+.families button:hover { background:#334842 }
+#notice { color:#ffbe8a; font-size:12px }
+#save { display:block; margin:10px 0 }
+:focus-visible { outline:2px solid var(--mint); outline-offset:1px }
+@media (max-height:430px) { .top { position:static } }
+@media (max-width:320px) { main {padding:5px 8px} .field {grid-template-columns:36% minmax(0,1fr)} }

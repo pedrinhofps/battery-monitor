@@ -1,0 +1,43 @@
+name: Linux CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    container: archlinux@sha256:77c25013573c376b92eb96021aa0e2920d7430c0cb81c44dcfe98838d4b05b4a
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Use a dated Arch package set
+        run: |
+          echo 'Server = https://archive.archlinux.org/repos/2026/12/16/$repo/os/$arch' > /etc/pacman.d/mirrorlist
+          pacman -Syyuu --needed --noconfirm git cmake ninja clang compiler-rt hidapi qt6-base qt6-tools qt6-declarative qt6-svg qt6-websockets dbus systemd glib2 python python-dbus python-gobject ttf-dejavu kpackage kirigami
+          useradd -m builder
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Validate source, Qt-free core, desktop and plugin
+        run: |
+          chown -R builder:builder "$GITHUB_WORKSPACE"
+          runuser -u builder -- bash -euo pipefail <<'BUILD'
+          python tools/check-public.py
+          bash -n packaging/arch/PKGBUILD.in
+          export QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software
+          export DBUS_SYSTEM_BUS_ADDRESS=unix:path=/tmp/no-system-bus
+          cmake -S . -B build/core -G Ninja -DBUILD_DESKTOP=OFF -DBUILD_DBUS_SERVICE=OFF -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=Debug '-DCMAKE_CXX_FLAGS=-fsanitize=address,undefined -fno-omit-frame-pointer'
+          cmake --build build/core -j2
+          UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/core --no-tests=error --output-on-failure
+          cmake -S . -B build/release -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_SYSCONFDIR=/etc
+          cmake --build build/release -j2
+          ctest --test-dir build/release --no-tests=error --output-on-failure
+          DESTDIR="$PWD/build/stage" cmake --install build/release
+          test -x build/stage/usr/bin/battery-monitor-service
+          test -f build/stage/usr/share/plasma/plasmoids/org.batterymonitor.panel/metadata.json
+          cmake -S plugins/taurilanzi -B build/plugin -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/plugin -j2
+          python plugins/taurilanzi/scripts/package.py
+          python plugins/taurilanzi/tests/verify_package.py
+          BUILD

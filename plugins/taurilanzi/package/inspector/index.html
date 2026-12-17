@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battery Monitor</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="colors.js"></script>
+<script defer src="images.js"></script>
+<script defer src="editor.js"></script>
+</head>
+<body>
+<main>
+<div class="top">
+<header><strong id="title">Battery Monitor</strong><small id="status">Conectando…</small></header>
+<div class="preview"><img id="image" alt="Prévia da tecla"></div>
+<nav id="tabs" aria-label="Editar aparência de"></nav>
+</div>
+<output id="notice" role="status"></output>
+<details open><summary>Dispositivos</summary><div id="devices"></div>
+<button id="add" hidden>＋ Adicionar dispositivo</button></details>
+<div id="sections"></div>
+<small id="save">As alterações são salvas automaticamente.</small>
+</main>
+</body>
+</html>
