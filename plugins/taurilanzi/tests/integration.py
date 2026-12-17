@@ -14,7 +14,6 @@ from urllib.parse import urlencode
 import dbus.service
 from dbus.mainloop.glib import DBusGMainLoop
 from gi.repository import GLib
-from playwright.async_api import async_playwright
 from websockets.asyncio.server import serve
 
 if len(sys.argv) == 1:
@@ -352,6 +351,10 @@ async def exercise(h, f):
     print("PASS levels, identities, visibility, expiry, owner, deduplication, capacity")
     h.saved["w"] = items(MOUSE, HEADSET)
     await h.change("w", lambda: h.event("w"))
+    if os.getenv("CHECK_PLUGIN_EVENTS"):
+        # CI uses different host fonts. Geometry and PNG signatures were checked at capture.
+        await h.stop()
+        return
     for name in ("device", "wide-1", "wide-2", "wide-3", "components", "offline", "level-100"):
         assert (OUT / (name + ".png")).read_bytes() == (ROOT / "docs/assets/screenshots" / (name + ".png")).read_bytes(), name
     print("PASS Reference PNG identity")
@@ -359,6 +362,7 @@ async def exercise(h, f):
         await h.stop()
         return
     await advanced(h, f)
+    from playwright.async_api import async_playwright
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(executable_path=os.environ.get("CHROMIUM", "/usr/lib/chromium/chromium"),
                                            args=["--disable-background-networking", "--disable-gpu"])
@@ -550,7 +554,7 @@ async def main():
         async with serve(host.connect, "127.0.0.1", 0) as server:
             await host.launch(server.sockets[0].getsockname()[1])
             fixture = await exercise(host, fixture)
-            if fixture is None:  # CHECK_RENDER
+            if fixture is None:  # Headless event or render check
                 task.cancel()
                 return
             # Replay the same serialized placements and XDG image store across

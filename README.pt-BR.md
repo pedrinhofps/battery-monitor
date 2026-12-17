@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">English</a> · <a href="README.pt-BR.md">Português brasileiro</a></p>
+<p align="center"><a href="README.md">English</a> | <a href="README.pt-BR.md">Português brasileiro</a></p>
 
 <p align="center"><img src="packaging/battery-monitor.svg" width="80" alt="Battery Monitor"></p>
 <h1 align="center">Battery Monitor</h1>
@@ -12,9 +12,7 @@ Acompanhe periféricos sem fio e Bluetooth no Linux pelo desktop, painel do KDE 
 </p>
 
 <p align="center">
-<img src="docs/assets/screenshots/pt-dark.png" alt="Tema escuro com dois dispositivos sem fio" width="65%">
-<img src="docs/assets/screenshots/solid-wide-3.png" alt="Battery Dashboard" width="31%"><br>
-<img src="docs/assets/screenshots/direct.png" alt="Plasma horizontal" width="172"> &nbsp; <img src="docs/assets/screenshots/compact.png" alt="Modo compacto" width="58">
+<img src="docs/assets/screenshots/pt-overview.png" alt="Battery Monitor · KDE Plasma · Taurilanzi" width="100%">
 </p>
 
 <p align="center"><em>Interfaces reais com leituras simuladas. O inspetor do plugin está em português brasileiro.</em></p>
@@ -60,6 +58,7 @@ O segundo pacote é opcional. Atualize os dois juntos se usar o widget. A base i
 
 No modo de edição do painel, escolha **Adicionar widgets → Battery Monitor**. Clique com o botão direito para ajustar dispositivos, ordem, espaçamento e modo direto ou compacto. Clique no ícone compacto para ver a lista. O widget segue os ícones do desktop e depende do serviço da sessão.
 
+<img src="docs/assets/screenshots/direct.png" alt="Plasma horizontal" width="172"> &nbsp; <img src="docs/assets/screenshots/compact.png" alt="Modo compacto" width="58"><br>
 <img src="docs/assets/screenshots/popup.png" alt="Janela expandida do Plasma" width="414">
 
 ## Plugin Taurilanzi

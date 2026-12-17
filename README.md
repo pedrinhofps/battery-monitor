@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">English</a> · <a href="README.pt-BR.md">Português brasileiro</a></p>
+<p align="center"><a href="README.md">English</a> | <a href="README.pt-BR.md">Português brasileiro</a></p>
 
 <p align="center"><img src="packaging/battery-monitor.svg" width="80" alt="Battery Monitor"></p>
 <h1 align="center">Battery Monitor</h1>
@@ -12,9 +12,7 @@ Track wireless and Bluetooth peripherals on Linux from the desktop, a KDE Plasma
 </p>
 
 <p align="center">
-<img src="docs/assets/screenshots/en-dark.png" alt="Dark theme with two wireless devices" width="65%">
-<img src="docs/assets/screenshots/solid-wide-3.png" alt="Battery Dashboard" width="31%"><br>
-<img src="docs/assets/screenshots/direct.png" alt="Plasma inline" width="172"> &nbsp; <img src="docs/assets/screenshots/compact.png" alt="Compact mode" width="58">
+<img src="docs/assets/screenshots/en-overview.png" alt="Battery Monitor · KDE Plasma · Taurilanzi" width="100%">
 </p>
 
 <p align="center"><em>Real interfaces with simulated readings. The plugin inspector is in Brazilian Portuguese.</em></p>
@@ -60,6 +58,7 @@ The second package is optional. Upgrade both together if you use Plasma. The bas
 
 In panel edit mode, choose **Add Widgets → Battery Monitor**. Right-click to select devices, order, spacing and inline or compact display. Click the compact icon to see the full list. The widget follows desktop icon choices and needs the session service.
 
+<img src="docs/assets/screenshots/direct.png" alt="Plasma inline" width="172"> &nbsp; <img src="docs/assets/screenshots/compact.png" alt="Compact mode" width="58"><br>
 <img src="docs/assets/screenshots/popup.png" alt="Expanded Plasma popup" width="414">
 
 ## Taurilanzi plugin
